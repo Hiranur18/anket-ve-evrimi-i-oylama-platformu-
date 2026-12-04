@@ -1,1 +1,1 @@
-# anket-ve-evrimi-i-oylama-platformu-
+# Anket ve Cevrimici Oylama Platformu (CMS ve Topluluk)
